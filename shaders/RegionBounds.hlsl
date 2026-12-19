@@ -21,7 +21,7 @@ RWByteAddressBuffer Args:register(u0);
  b.zw=~b.zw;
  // Conservative pixel margin retained for regional composition.
  int2 lo=max(int2(0,0),int2(b.xy)-3);
- int2 hi=min(int2(w,h),int2(b.zw)+4);
+ int2 hi=int2(w,h); // Finish has no viewport CB. Cover all possible upscaled destinations.
  // Malformed bounds must never shrink the safe region.
  if(any(b.xy>b.zw)||b.z>=w||b.w>=h){lo=0;hi=int2(w,h);}
  Args.Store3(0,uint3((uint2(hi-lo)+7)/8,1));Args.Store4(12,uint4(lo,hi));
