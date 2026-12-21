@@ -1,0 +1,1385 @@
+{
+  "schema_version": 1,
+  "profiles": [
+    {
+      "mesh": "IAFAnimObjectNukaCherry.nif",
+      "shape": "DynamicBottleLiquids:iafanimobjectnukacherry",
+      "vertices": 726,
+      "indices": 2304,
+      "empty": false,
+      "matrix": [
+        0.9,
+        0,
+        0,
+        0,
+        0,
+        0,
+        -0.9,
+        9.5080078125,
+        0,
+        0.9,
+        0,
+        0.94482421875,
+        0,
+        0,
+        0,
+        1
+      ],
+      "rings": [
+        [
+          0.5,
+          2.9
+        ],
+        [
+          3,
+          3.3
+        ],
+        [
+          5.35,
+          3.52
+        ],
+        [
+          7.9,
+          3.51
+        ],
+        [
+          10.7,
+          3.15
+        ],
+        [
+          14.9,
+          2
+        ],
+        [
+          17.9,
+          1.35
+        ],
+        [
+          19.9,
+          1.24
+        ]
+      ],
+      "controls": {}
+    },
+    {
+      "mesh": "IAFAnimObjectNukaCide.nif",
+      "shape": "DynamicBottleLiquids:iafanimobjectnukacide",
+      "vertices": 803,
+      "indices": 2952,
+      "empty": false,
+      "matrix": [
+        0.9,
+        0,
+        0,
+        0,
+        0,
+        0,
+        -0.9,
+        9.5080078125,
+        0,
+        0.9,
+        0,
+        0.94482421875,
+        0,
+        0,
+        0,
+        1
+      ],
+      "rings": [
+        [
+          0.5,
+          2.9
+        ],
+        [
+          3,
+          3.3
+        ],
+        [
+          5.35,
+          3.52
+        ],
+        [
+          7.9,
+          3.51
+        ],
+        [
+          10.7,
+          3.15
+        ],
+        [
+          14.9,
+          2
+        ],
+        [
+          17.9,
+          1.35
+        ],
+        [
+          19.9,
+          1.24
+        ]
+      ],
+      "controls": {}
+    },
+    {
+      "mesh": "IAFAnimObjectNukaCooler.nif",
+      "shape": "DynamicBottleLiquids:iafanimobjectnukacooler",
+      "vertices": 803,
+      "indices": 2952,
+      "empty": false,
+      "matrix": [
+        0.9,
+        0,
+        0,
+        0,
+        0,
+        0,
+        -0.9,
+        9.5080078125,
+        0,
+        0.9,
+        0,
+        0.94482421875,
+        0,
+        0,
+        0,
+        1
+      ],
+      "rings": [
+        [
+          0.5,
+          2.9
+        ],
+        [
+          3,
+          3.3
+        ],
+        [
+          5.35,
+          3.52
+        ],
+        [
+          7.9,
+          3.51
+        ],
+        [
+          10.7,
+          3.15
+        ],
+        [
+          14.9,
+          2
+        ],
+        [
+          17.9,
+          1.35
+        ],
+        [
+          19.9,
+          1.24
+        ]
+      ],
+      "controls": {}
+    },
+    {
+      "mesh": "IAFAnimObjectNukaDark.nif",
+      "shape": "DynamicBottleLiquids:iafanimobjectnukadark",
+      "vertices": 803,
+      "indices": 2952,
+      "empty": false,
+      "matrix": [
+        0.9,
+        0,
+        0,
+        0,
+        0,
+        0,
+        -0.9,
+        9.5080078125,
+        0,
+        0.9,
+        0,
+        0.94482421875,
+        0,
+        0,
+        0,
+        1
+      ],
+      "rings": [
+        [
+          0.5,
+          2.9
+        ],
+        [
+          3,
+          3.3
+        ],
+        [
+          5.35,
+          3.52
+        ],
+        [
+          7.9,
+          3.51
+        ],
+        [
+          10.7,
+          3.15
+        ],
+        [
+          14.9,
+          2
+        ],
+        [
+          17.9,
+          1.35
+        ],
+        [
+          19.9,
+          1.24
+        ]
+      ],
+      "controls": {}
+    },
+    {
+      "mesh": "IAFAnimObjectNukaEmpty.nif",
+      "shape": "DynamicBottleLiquids:iafanimobjectnukaempty",
+      "vertices": 803,
+      "indices": 2952,
+      "empty": true,
+      "matrix": [
+        0.9,
+        0,
+        0,
+        0,
+        0,
+        0,
+        -0.9,
+        9.5080078125,
+        0,
+        0.9,
+        0,
+        0.94482421875,
+        0,
+        0,
+        0,
+        1
+      ],
+      "rings": [
+        [
+          0.5,
+          2.9
+        ],
+        [
+          3,
+          3.3
+        ],
+        [
+          5.35,
+          3.52
+        ],
+        [
+          7.9,
+          3.51
+        ],
+        [
+          10.7,
+          3.15
+        ],
+        [
+          14.9,
+          2
+        ],
+        [
+          17.9,
+          1.35
+        ],
+        [
+          19.9,
+          1.24
+        ]
+      ],
+      "controls": {}
+    },
+    {
+      "mesh": "IAFAnimObjectNukaGrape.nif",
+      "shape": "DynamicBottleLiquids:iafanimobjectnukagrape",
+      "vertices": 726,
+      "indices": 2304,
+      "empty": false,
+      "matrix": [
+        0.9,
+        0,
+        0,
+        0,
+        0,
+        0,
+        -0.9,
+        9.5080078125,
+        0,
+        0.9,
+        0,
+        0.94482421875,
+        0,
+        0,
+        0,
+        1
+      ],
+      "rings": [
+        [
+          0.5,
+          2.9
+        ],
+        [
+          3,
+          3.3
+        ],
+        [
+          5.35,
+          3.52
+        ],
+        [
+          7.9,
+          3.51
+        ],
+        [
+          10.7,
+          3.15
+        ],
+        [
+          14.9,
+          2
+        ],
+        [
+          17.9,
+          1.35
+        ],
+        [
+          19.9,
+          1.24
+        ]
+      ],
+      "controls": {}
+    },
+    {
+      "mesh": "IAFAnimObjectNukaLove.nif",
+      "shape": "DynamicBottleLiquids:iafanimobjectnukalove",
+      "vertices": 803,
+      "indices": 2952,
+      "empty": false,
+      "matrix": [
+        0.9,
+        0,
+        0,
+        0,
+        0,
+        0,
+        -0.9,
+        9.5080078125,
+        0,
+        0.9,
+        0,
+        0.94482421875,
+        0,
+        0,
+        0,
+        1
+      ],
+      "rings": [
+        [
+          0.5,
+          2.9
+        ],
+        [
+          3,
+          3.3
+        ],
+        [
+          5.35,
+          3.52
+        ],
+        [
+          7.9,
+          3.51
+        ],
+        [
+          10.7,
+          3.15
+        ],
+        [
+          14.9,
+          2
+        ],
+        [
+          17.9,
+          1.35
+        ],
+        [
+          19.9,
+          1.24
+        ]
+      ],
+      "controls": {}
+    },
+    {
+      "mesh": "IAFAnimObjectNukaMix.nif",
+      "shape": "DynamicBottleLiquids:iafanimobjectnukamix",
+      "vertices": 803,
+      "indices": 2952,
+      "empty": false,
+      "matrix": [
+        0.9,
+        0,
+        0,
+        0,
+        0,
+        0,
+        -0.9,
+        9.5080078125,
+        0,
+        0.9,
+        0,
+        0.94482421875,
+        0,
+        0,
+        0,
+        1
+      ],
+      "rings": [
+        [
+          0.5,
+          2.9
+        ],
+        [
+          3,
+          3.3
+        ],
+        [
+          5.35,
+          3.52
+        ],
+        [
+          7.9,
+          3.51
+        ],
+        [
+          10.7,
+          3.15
+        ],
+        [
+          14.9,
+          2
+        ],
+        [
+          17.9,
+          1.35
+        ],
+        [
+          19.9,
+          1.24
+        ]
+      ],
+      "controls": {}
+    },
+    {
+      "mesh": "IAFAnimObjectNukaOrange.nif",
+      "shape": "DynamicBottleLiquids:iafanimobjectnukaorange",
+      "vertices": 803,
+      "indices": 2952,
+      "empty": false,
+      "matrix": [
+        0.9,
+        0,
+        0,
+        0,
+        0,
+        0,
+        -0.9,
+        9.5080078125,
+        0,
+        0.9,
+        0,
+        0.94482421875,
+        0,
+        0,
+        0,
+        1
+      ],
+      "rings": [
+        [
+          0.5,
+          2.9
+        ],
+        [
+          3,
+          3.3
+        ],
+        [
+          5.35,
+          3.52
+        ],
+        [
+          7.9,
+          3.51
+        ],
+        [
+          10.7,
+          3.15
+        ],
+        [
+          14.9,
+          2
+        ],
+        [
+          17.9,
+          1.35
+        ],
+        [
+          19.9,
+          1.24
+        ]
+      ],
+      "controls": {}
+    },
+    {
+      "mesh": "IAFAnimObjectNukaPunch.nif",
+      "shape": "DynamicBottleLiquids:iafanimobjectnukapunch",
+      "vertices": 803,
+      "indices": 2952,
+      "empty": false,
+      "matrix": [
+        0.9,
+        0,
+        0,
+        0,
+        0,
+        0,
+        -0.9,
+        9.5080078125,
+        0,
+        0.9,
+        0,
+        0.94482421875,
+        0,
+        0,
+        0,
+        1
+      ],
+      "rings": [
+        [
+          0.5,
+          2.9
+        ],
+        [
+          3,
+          3.3
+        ],
+        [
+          5.35,
+          3.52
+        ],
+        [
+          7.9,
+          3.51
+        ],
+        [
+          10.7,
+          3.15
+        ],
+        [
+          14.9,
+          2
+        ],
+        [
+          17.9,
+          1.35
+        ],
+        [
+          19.9,
+          1.24
+        ]
+      ],
+      "controls": {}
+    },
+    {
+      "mesh": "IAFAnimObjectNukaQuantum.nif",
+      "shape": "DynamicBottleLiquids:iafanimobjectnukaquantum",
+      "vertices": 763,
+      "indices": 2691,
+      "empty": false,
+      "matrix": [
+        0.9,
+        0,
+        0,
+        0,
+        0,
+        0,
+        -0.9,
+        9.5080078125,
+        0,
+        0.9,
+        0,
+        0.94482421875,
+        0,
+        0,
+        0,
+        1
+      ],
+      "rings": [
+        [
+          0.5,
+          2.9
+        ],
+        [
+          3,
+          3.3
+        ],
+        [
+          5.35,
+          3.52
+        ],
+        [
+          7.9,
+          3.51
+        ],
+        [
+          10.7,
+          3.15
+        ],
+        [
+          14.9,
+          2
+        ],
+        [
+          17.9,
+          1.35
+        ],
+        [
+          19.9,
+          1.24
+        ]
+      ],
+      "controls": {}
+    },
+    {
+      "mesh": "IAFAnimObjectNukaQuartz.nif",
+      "shape": "DynamicBottleLiquids:iafanimobjectnukaquartz",
+      "vertices": 803,
+      "indices": 2952,
+      "empty": false,
+      "matrix": [
+        0.9,
+        0,
+        0,
+        0,
+        0,
+        0,
+        -0.9,
+        9.5080078125,
+        0,
+        0.9,
+        0,
+        0.94482421875,
+        0,
+        0,
+        0,
+        1
+      ],
+      "rings": [
+        [
+          0.5,
+          2.9
+        ],
+        [
+          3,
+          3.3
+        ],
+        [
+          5.35,
+          3.52
+        ],
+        [
+          7.9,
+          3.51
+        ],
+        [
+          10.7,
+          3.15
+        ],
+        [
+          14.9,
+          2
+        ],
+        [
+          17.9,
+          1.35
+        ],
+        [
+          19.9,
+          1.24
+        ]
+      ],
+      "controls": {}
+    },
+    {
+      "mesh": "IAFAnimObjectNukaRay.nif",
+      "shape": "DynamicBottleLiquids:iafanimobjectnukaray",
+      "vertices": 803,
+      "indices": 2952,
+      "empty": false,
+      "matrix": [
+        0.9,
+        0,
+        0,
+        0,
+        0,
+        0,
+        -0.9,
+        9.5080078125,
+        0,
+        0.9,
+        0,
+        0.94482421875,
+        0,
+        0,
+        0,
+        1
+      ],
+      "rings": [
+        [
+          0.5,
+          2.9
+        ],
+        [
+          3,
+          3.3
+        ],
+        [
+          5.35,
+          3.52
+        ],
+        [
+          7.9,
+          3.51
+        ],
+        [
+          10.7,
+          3.15
+        ],
+        [
+          14.9,
+          2
+        ],
+        [
+          17.9,
+          1.35
+        ],
+        [
+          19.9,
+          1.24
+        ]
+      ],
+      "controls": {}
+    },
+    {
+      "mesh": "IAFAnimObjectNukaReal.nif",
+      "shape": "DynamicBottleLiquids:iafanimobjectnukareal",
+      "vertices": 803,
+      "indices": 2952,
+      "empty": false,
+      "matrix": [
+        0.9,
+        0,
+        0,
+        0,
+        0,
+        0,
+        -0.9,
+        9.5080078125,
+        0,
+        0.9,
+        0,
+        0.94482421875,
+        0,
+        0,
+        0,
+        1
+      ],
+      "rings": [
+        [
+          0.5,
+          2.9
+        ],
+        [
+          3,
+          3.3
+        ],
+        [
+          5.35,
+          3.52
+        ],
+        [
+          7.9,
+          3.51
+        ],
+        [
+          10.7,
+          3.15
+        ],
+        [
+          14.9,
+          2
+        ],
+        [
+          17.9,
+          1.35
+        ],
+        [
+          19.9,
+          1.24
+        ]
+      ],
+      "controls": {}
+    },
+    {
+      "mesh": "IAFAnimObjectNukaRush.nif",
+      "shape": "DynamicBottleLiquids:iafanimobjectnukarush",
+      "vertices": 803,
+      "indices": 2952,
+      "empty": false,
+      "matrix": [
+        0.9,
+        0,
+        0,
+        0,
+        0,
+        0,
+        -0.9,
+        9.5080078125,
+        0,
+        0.9,
+        0,
+        0.94482421875,
+        0,
+        0,
+        0,
+        1
+      ],
+      "rings": [
+        [
+          0.5,
+          2.9
+        ],
+        [
+          3,
+          3.3
+        ],
+        [
+          5.35,
+          3.52
+        ],
+        [
+          7.9,
+          3.51
+        ],
+        [
+          10.7,
+          3.15
+        ],
+        [
+          14.9,
+          2
+        ],
+        [
+          17.9,
+          1.35
+        ],
+        [
+          19.9,
+          1.24
+        ]
+      ],
+      "controls": {}
+    },
+    {
+      "mesh": "IAFAnimObjectNukaVictory.nif",
+      "shape": "DynamicBottleLiquids:iafanimobjectnukavictory",
+      "vertices": 763,
+      "indices": 2691,
+      "empty": false,
+      "matrix": [
+        0.9,
+        0,
+        0,
+        0,
+        0,
+        0,
+        -0.9,
+        9.5080078125,
+        0,
+        0.9,
+        0,
+        0.94482421875,
+        0,
+        0,
+        0,
+        1
+      ],
+      "rings": [
+        [
+          0.5,
+          2.9
+        ],
+        [
+          3,
+          3.3
+        ],
+        [
+          5.35,
+          3.52
+        ],
+        [
+          7.9,
+          3.51
+        ],
+        [
+          10.7,
+          3.15
+        ],
+        [
+          14.9,
+          2
+        ],
+        [
+          17.9,
+          1.35
+        ],
+        [
+          19.9,
+          1.24
+        ]
+      ],
+      "controls": {}
+    },
+    {
+      "mesh": "IAFAnimObjectNukaVoid.nif",
+      "shape": "DynamicBottleLiquids:iafanimobjectnukavoid",
+      "vertices": 803,
+      "indices": 2952,
+      "empty": false,
+      "matrix": [
+        0.9,
+        0,
+        0,
+        0,
+        0,
+        0,
+        -0.9,
+        9.5080078125,
+        0,
+        0.9,
+        0,
+        0.94482421875,
+        0,
+        0,
+        0,
+        1
+      ],
+      "rings": [
+        [
+          0.5,
+          2.9
+        ],
+        [
+          3,
+          3.3
+        ],
+        [
+          5.35,
+          3.52
+        ],
+        [
+          7.9,
+          3.51
+        ],
+        [
+          10.7,
+          3.15
+        ],
+        [
+          14.9,
+          2
+        ],
+        [
+          17.9,
+          1.35
+        ],
+        [
+          19.9,
+          1.24
+        ]
+      ],
+      "controls": {}
+    },
+    {
+      "mesh": "IAFAnimObjectNukaWild.nif",
+      "shape": "DynamicBottleLiquids:iafanimobjectnukawild",
+      "vertices": 763,
+      "indices": 2691,
+      "empty": false,
+      "matrix": [
+        0.9,
+        0,
+        0,
+        0,
+        0,
+        0,
+        -0.9,
+        9.5080078125,
+        0,
+        0.9,
+        0,
+        0.94482421875,
+        0,
+        0,
+        0,
+        1
+      ],
+      "rings": [
+        [
+          0.5,
+          2.9
+        ],
+        [
+          3,
+          3.3
+        ],
+        [
+          5.35,
+          3.52
+        ],
+        [
+          7.9,
+          3.51
+        ],
+        [
+          10.7,
+          3.15
+        ],
+        [
+          14.9,
+          2
+        ],
+        [
+          17.9,
+          1.35
+        ],
+        [
+          19.9,
+          1.24
+        ]
+      ],
+      "controls": {}
+    },
+    {
+      "mesh": "IAFAnimObjectNukaXtreme.nif",
+      "shape": "DynamicBottleLiquids:iafanimobjectnukaxtreme",
+      "vertices": 803,
+      "indices": 2952,
+      "empty": false,
+      "matrix": [
+        0.9,
+        0,
+        0,
+        0,
+        0,
+        0,
+        -0.9,
+        9.5080078125,
+        0,
+        0.9,
+        0,
+        0.94482421875,
+        0,
+        0,
+        0,
+        1
+      ],
+      "rings": [
+        [
+          0.5,
+          2.9
+        ],
+        [
+          3,
+          3.3
+        ],
+        [
+          5.35,
+          3.52
+        ],
+        [
+          7.9,
+          3.51
+        ],
+        [
+          10.7,
+          3.15
+        ],
+        [
+          14.9,
+          2
+        ],
+        [
+          17.9,
+          1.35
+        ],
+        [
+          19.9,
+          1.24
+        ]
+      ],
+      "controls": {}
+    },
+    {
+      "mesh": "NukaColaBottleCherry.nif",
+      "shape": "DynamicBottleLiquids:nukacolabottlecherry",
+      "vertices": 726,
+      "indices": 2304,
+      "empty": false,
+      "matrix": [
+        0.9,
+        0,
+        0,
+        0,
+        0,
+        0,
+        -0.9,
+        9.5080078125,
+        0,
+        0.9,
+        0,
+        0.94482421875,
+        0,
+        0,
+        0,
+        1
+      ],
+      "rings": [
+        [
+          0.5,
+          2.9
+        ],
+        [
+          3,
+          3.3
+        ],
+        [
+          5.35,
+          3.52
+        ],
+        [
+          7.9,
+          3.51
+        ],
+        [
+          10.7,
+          3.15
+        ],
+        [
+          14.9,
+          2
+        ],
+        [
+          17.9,
+          1.35
+        ],
+        [
+          19.9,
+          1.24
+        ]
+      ],
+      "controls": {}
+    },
+    {
+      "mesh": "NukaColaBottleEmpty.nif",
+      "shape": "DynamicBottleLiquids:nukacolabottleempty",
+      "vertices": 803,
+      "indices": 2952,
+      "empty": true,
+      "matrix": [
+        0.9,
+        0,
+        0,
+        0,
+        0,
+        0,
+        -0.9,
+        9.5080078125,
+        0,
+        0.9,
+        0,
+        0.94482421875,
+        0,
+        0,
+        0,
+        1
+      ],
+      "rings": [
+        [
+          0.5,
+          2.9
+        ],
+        [
+          3,
+          3.3
+        ],
+        [
+          5.35,
+          3.52
+        ],
+        [
+          7.9,
+          3.51
+        ],
+        [
+          10.7,
+          3.15
+        ],
+        [
+          14.9,
+          2
+        ],
+        [
+          17.9,
+          1.35
+        ],
+        [
+          19.9,
+          1.24
+        ]
+      ],
+      "controls": {}
+    },
+    {
+      "mesh": "NukaColaBottleFull.nif",
+      "shape": "DynamicBottleLiquids:nukacolabottlefull",
+      "vertices": 803,
+      "indices": 2952,
+      "empty": false,
+      "matrix": [
+        0.9,
+        0,
+        0,
+        0,
+        0,
+        0,
+        -0.9,
+        9.5080078125,
+        0,
+        0.9,
+        0,
+        0.94482421875,
+        0,
+        0,
+        0,
+        1
+      ],
+      "rings": [
+        [
+          0.5,
+          2.9
+        ],
+        [
+          3,
+          3.3
+        ],
+        [
+          5.35,
+          3.52
+        ],
+        [
+          7.9,
+          3.51
+        ],
+        [
+          10.7,
+          3.15
+        ],
+        [
+          14.9,
+          2
+        ],
+        [
+          17.9,
+          1.35
+        ],
+        [
+          19.9,
+          1.24
+        ]
+      ],
+      "controls": {}
+    },
+    {
+      "mesh": "NukaColaBottleQuantum.nif",
+      "shape": "DynamicBottleLiquids:nukacolabottlequantum",
+      "vertices": 763,
+      "indices": 2691,
+      "empty": false,
+      "matrix": [
+        0.9,
+        0,
+        0,
+        0,
+        0,
+        0,
+        -0.9,
+        9.5080078125,
+        0,
+        0.9,
+        0,
+        0.94482421875,
+        0,
+        0,
+        0,
+        1
+      ],
+      "rings": [
+        [
+          0.5,
+          2.9
+        ],
+        [
+          3,
+          3.3
+        ],
+        [
+          5.35,
+          3.52
+        ],
+        [
+          7.9,
+          3.51
+        ],
+        [
+          10.7,
+          3.15
+        ],
+        [
+          14.9,
+          2
+        ],
+        [
+          17.9,
+          1.35
+        ],
+        [
+          19.9,
+          1.24
+        ]
+      ],
+      "controls": {}
+    }
+  ]
+}

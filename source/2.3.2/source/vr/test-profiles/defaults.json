@@ -1,0 +1,271 @@
+{
+  "groups": {
+    "beer": {
+      "bubble_density": 0.35,
+      "glass_opacity": 0.4,
+      "glass_thickness": 0.16,
+      "liquid_level": 0.9,
+      "opacity": 0.78,
+      "refraction_strength": 3.0,
+      "scattering_strength": 1.0,
+      "wet_absorption": 0.45,
+      "wet_drying": 3.5,
+      "wet_refraction": 0.75,
+      "wet_smoothness": 0.9,
+      "shaking_bubbles": 1.0
+    },
+    "cola": {
+      "bubble_density": 1.0,
+      "glass_opacity": 0.0,
+      "glass_thickness": 0.6,
+      "liquid_level": 0.98,
+      "opacity": 0.97,
+      "refraction_strength": 8.0,
+      "scattering_strength": 1.0,
+      "wet_absorption": 1.0,
+      "wet_drying": 1.4,
+      "wet_refraction": 0.75,
+      "wet_smoothness": 1.0,
+      "shaking_bubbles": 1.0
+    },
+    "spirits": {
+      "bubble_density": 0.0,
+      "glass_opacity": 0.45,
+      "glass_thickness": 0.16,
+      "liquid_level": 0.95,
+      "opacity": 0.55,
+      "refraction_strength": 3.0,
+      "scattering_strength": 1.0,
+      "wet_absorption": 1.0,
+      "wet_drying": 1.4,
+      "wet_refraction": 0.75,
+      "wet_smoothness": 1.0,
+      "shaking_bubbles": 1.0
+    },
+    "vim": {
+      "bubble_density": 0.6,
+      "glass_opacity": 0.1,
+      "glass_thickness": 0.3,
+      "glow_strength": 0.0,
+      "liquid_level": 0.95,
+      "opacity": 0.7,
+      "refraction_strength": 4.0,
+      "scattering_strength": 1.0,
+      "wet_absorption": 1.0,
+      "wet_drying": 1.4,
+      "wet_refraction": 0.75,
+      "wet_smoothness": 1.0,
+      "shaking_bubbles": 1.0
+    }
+  },
+  "meshes": {
+    "BottleVodka01.nif": {
+      "bubble_density": 0.0,
+      "glass_opacity": 0.2,
+      "glass_thickness": 0.16,
+      "liquid_level": 0.97,
+      "opacity": 0.0,
+      "refraction_strength": 3.0,
+      "scattering_strength": 1.0
+    },
+    "BottleWine01.nif": {
+      "opacity": 0.8
+    },
+    "DLC03SapBottle01.nif": {
+      "glass_opacity": 0.2,
+      "glass_thickness": 0.5,
+      "liquid_level": 0.9,
+      "refraction_strength": 6.0
+    },
+    "DLC03_VimBottle.nif": {
+      "glass_color": "#E8E4DA",
+      "liquid_color": "#B77927"
+    },
+    "DLC03_VimBottle_Refresh.nif": {
+      "glow_strength": 0.1
+    },
+    "DLC04_NukaColaBottleCide.nif": {
+      "glass_color": "#E8E4DA",
+      "glow_strength": 0.0,
+      "liquid_color": "#706E76"
+    },
+    "NukaColaBottleQuantum.nif": {
+      "glow_strength": 1.2
+    },
+    "NukadarkBottle.nif": {
+      "opacity": 1.0
+    },
+    "NukaquartzBottleFull.nif": {
+      "glow_strength": 1.2
+    },
+    "Nukavictory.nif": {
+      "glow_strength": 1.2
+    },
+    "nukacide.nif": {
+      "glass_color": "#E8E4DA",
+      "glow_strength": 0.0,
+      "liquid_color": "#706E76"
+    },
+    "DLC04_NukaColaBottleQuartz.nif": {
+      "glow_strength": 1.2
+    },
+    "DLC04_NukaColaBottleVictory.nif": {
+      "glow_strength": 1.2
+    },
+    "IAFAnimObjectNukaCherry.nif": {
+      "glass_color": "#E8E4DA",
+      "liquid_color": "#5C0000",
+      "glow_strength": 0.0
+    },
+    "IAFAnimObjectNukaCide.nif": {
+      "glass_color": "#E8E4DA",
+      "liquid_color": "#706E76",
+      "glow_strength": 0.0
+    },
+    "IAFAnimObjectNukaCooler.nif": {
+      "glass_color": "#FFFFFF",
+      "liquid_color": "#286B00",
+      "glow_strength": 0.0
+    },
+    "IAFAnimObjectNukaDark.nif": {
+      "glass_color": "#FFFFFF",
+      "liquid_color": "#3B3028",
+      "glow_strength": 0.0,
+      "opacity": 1.0
+    },
+    "IAFAnimObjectNukaEmpty.nif": {
+      "glass_color": "#E8E4DA",
+      "liquid_color": "#000000",
+      "glow_strength": 0.0
+    },
+    "IAFAnimObjectNukaGrape.nif": {
+      "glass_color": "#FFFFFF",
+      "liquid_color": "#2C004C",
+      "glow_strength": 0.0
+    },
+    "IAFAnimObjectNukaLove.nif": {
+      "glass_color": "#FFFFFF",
+      "liquid_color": "#9E007B",
+      "glow_strength": 0.0
+    },
+    "IAFAnimObjectNukaMix.nif": {
+      "glass_color": "#FFFFFF",
+      "liquid_color": "#44272C",
+      "glow_strength": 0.0
+    },
+    "IAFAnimObjectNukaOrange.nif": {
+      "glass_color": "#FFFFFF",
+      "liquid_color": "#9A4101",
+      "glow_strength": 0.0
+    },
+    "IAFAnimObjectNukaPunch.nif": {
+      "glass_color": "#FFFFFF",
+      "liquid_color": "#5D0000",
+      "glow_strength": 0.0
+    },
+    "IAFAnimObjectNukaQuantum.nif": {
+      "glass_color": "#E8E4DA",
+      "liquid_color": "#296163",
+      "glow_strength": 1.2
+    },
+    "IAFAnimObjectNukaQuartz.nif": {
+      "glass_color": "#FFFFFF",
+      "liquid_color": "#8F8C72",
+      "glow_strength": 1.2
+    },
+    "IAFAnimObjectNukaRay.nif": {
+      "glass_color": "#FFFFFF",
+      "liquid_color": "#AD6500",
+      "glow_strength": 0.0
+    },
+    "IAFAnimObjectNukaReal.nif": {
+      "glass_color": "#E8E4DA",
+      "liquid_color": "#320A08",
+      "glow_strength": 0.0
+    },
+    "IAFAnimObjectNukaRush.nif": {
+      "glass_color": "#FFFFFF",
+      "liquid_color": "#08764A",
+      "glow_strength": 0.0
+    },
+    "IAFAnimObjectNukaVictory.nif": {
+      "glass_color": "#FFFFFF",
+      "liquid_color": "#873D00",
+      "glow_strength": 1.2
+    },
+    "IAFAnimObjectNukaVoid.nif": {
+      "glass_color": "#FFFFFF",
+      "liquid_color": "#0A185E",
+      "glow_strength": 0.0
+    },
+    "IAFAnimObjectNukaWild.nif": {
+      "glass_color": "#FFFFFF",
+      "liquid_color": "#542510",
+      "glow_strength": 0.0
+    },
+    "IAFAnimObjectNukaXtreme.nif": {
+      "glass_color": "#FFFFFF",
+      "liquid_color": "#3A6E62",
+      "glow_strength": 0.0
+    },
+    "IAFAnimObjectVim.nif": {
+      "glass_color": "#E8E4DA",
+      "liquid_color": "#B77927",
+      "glow_strength": 0.0
+    },
+    "IAFAnimObjectVimCaptainBlend.nif": {
+      "glass_color": "#E8E4DA",
+      "liquid_color": "#B56732",
+      "glow_strength": 0.0
+    },
+    "IAFAnimObjectVimQuartz.nif": {
+      "glass_color": "#E8E4DA",
+      "liquid_color": "#D8C98F",
+      "glow_strength": 0.0
+    },
+    "IAFAnimObjectVimRefresh.nif": {
+      "glass_color": "#E8E4DA",
+      "liquid_color": "#8BAB50",
+      "glow_strength": 0.1
+    },
+    "IAFAnimObjectBottle.nif": {
+      "glass_color": "#8F7043",
+      "liquid_color": "#A96725",
+      "glow_strength": 0.0
+    },
+    "IAFAnimObjectBourbon.nif": {
+      "glass_color": "#C8623B",
+      "liquid_color": "#9F5422",
+      "glow_strength": 0.0
+    },
+    "IAFAnimObjectRum.nif": {
+      "glass_color": "#C8623B",
+      "liquid_color": "#88451E",
+      "glow_strength": 0.0
+    },
+    "IAFAnimObjectVodka.nif": {
+      "glass_color": "#C8C6C8",
+      "liquid_color": "#DAD9CF",
+      "glow_strength": 0.0,
+      "bubble_density": 0.0,
+      "glass_opacity": 0.2,
+      "glass_thickness": 0.16,
+      "liquid_level": 0.97,
+      "opacity": 0.0,
+      "refraction_strength": 3.0,
+      "scattering_strength": 1.0
+    },
+    "IAFAnimObjectWhiskey.nif": {
+      "glass_color": "#C8623B",
+      "liquid_color": "#9F5422",
+      "glow_strength": 0.0
+    },
+    "IAFAnimObjectWine.nif": {
+      "glass_color": "#C86C8B",
+      "liquid_color": "#64172D",
+      "glow_strength": 0.0,
+      "opacity": 0.8
+    }
+  },
+  "schema_version": 1
+}

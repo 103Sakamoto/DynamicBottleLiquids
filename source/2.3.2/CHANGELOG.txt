@@ -1,0 +1,79 @@
+Dynamic Bottle Liquids 2.3.2
+
+Desktop (OG 1.10.163 / NG 1.10.984 / AE 1.11.240):
+- Upscaling compatibility (Community Shaders Upscaling & standalone Upscaling.dll
+  DLSS / FSR at any non-native resolution scale):
+  * Hooks DrawWorld::Imagespace entry at kPostPostLoad (cleanly chaining existing
+    detours and preserving DrawWorld* self) to compose optical MRTs at native
+    RenderSize before pre-HDR upscalers resolve, fixing floating/shrunk composed
+    bottles and startup hook-order crashes alongside Upscaling.dll.
+  * Preserves regional compute composition, retains HDR/HDRCS hooks as an
+    idempotent fallback, and adds a post-upscale remap in OpticalCompose if an
+    upscaler ever resolves prior to DrawWorld::Imagespace.
+- Calmer, more natural liquid motion (Desktop & VR):
+  * Split cavity reference scaling: keeps FO4 3.35/9.5 reference for wave
+    dispersion and slosh frequency while using Skyrim Alto Wine 7.0366/9.8622
+    reference for wave height attenuation and wave/slosh settling multipliers.
+  * Cavity-scaled slosh oscillator replacing fixed 4.80 Hz / -0.460517/s damping.
+  * Ported Skyrim's restWorldThreshold=0.1 quiet-tail smooth ramp-down to exact
+    zero (0.2s grace + 0.4s smoothstep fade) across waves, fine ripples, and slosh.
+  * Switched reflection ripples to Skyrim's 1/72 spatial scale and linear
+    cavity-height-proportional envelope.
+- Major CPU & GPU performance optimizations:
+  * 64-slice exact interval-culled volume solver with 4-wide SIMD wave
+    evaluation, compact WaveBasis, 2D tangent-basis foam relaxation, and
+    deep-underwater carbonation wave skip.
+  * Reduced per-bottle CPU/GPU overhead via CopyLiveConstants, SimulateInto,
+    cached mirror/cold checks, trimmed RegionComposer state, ShieldDirect
+    allocation skip, gated condensation/ALU hash, raymarch surface-band skip,
+    closed-form surface normal, zero-shift forward fetch gate, and precomputed
+    SimulationToMesh.
+- Stability and visual fixes: HDR-compose failure isolation, DrawIndexed
+  backoff/rollback, Tuning mutex/shutdown safety, GodrayShield s0 sampler &
+  clear-glass mask fixes, zero-refraction border warp fix, upscaled forward
+  ActiveBounds, condensationSlope distance fix, uniform quad derivatives, and
+  case-insensitive tuning.
+
+Fallout 4 VR (1.2.72):
+- Crash & safety hardening: Havok-TLS deferred releases for all retired
+  geometry and grabbed bottles, CRT-exit cleanup guards, save-load record
+  drain, atomic draw-table routing, thread-local busy flag, mutex protection
+  around NativeOptics, validated capture state, and isolated HDR failures.
+- Desktop 2.3.2 feature & performance parity: 3-mode calm cavity-scaled surface
+  waves with quiet-tail cutoff and Skyrim 1/72 linear ripples, 64-slice SIMD
+  liquid solver, 1280 scene bubble budget, IAF drinking sessions, cold-bottle
+  condensation droplets, cached FrostQueue/depth SRVs, fixed inventory preview
+  optics and zero-refraction border warp, and stereo cylinder/zero-wave shaders.
+
+Compatibility patches (Desktop & VR):
+- Added optional FOMOD support for Molotov Cocktail Replacer (1K - 2K)
+  (https://www.nexusmods.com/fallout4/mods/112435).
+- Added optional FOMOD support for Purified and Dirty Water Bottle Replacer
+  (1K - 2K) (https://www.nexusmods.com/fallout4/mods/112613).
+- Added optional FOMOD support for Stories from Nuka-World
+  (https://www.nexusmods.com/fallout4/mods/112451): 7 custom Nuka-Cola bottles
+  plus 2 MSWP material rules for Lemon and Lime.
+
+Dynamic Bottle Liquids 2.3.1
+
+- Fallout 4 VR defers cleanup of geometry removed from the render cache
+  until the physics allocator is available. This fixes the reported
+  crash during collision cleanup of an empty Sunset Sarsaparilla bottle.
+
+Dynamic Bottle Liquids 2.3
+
+- Vanilla Molotov bottles have dynamic liquid in the main installation.
+- The installer includes the previously released renderer for Fallout 4 VR
+  1.2.72 and its VR compatibility options.
+
+Desktop
+
+- Filled world bottles receive God-ray protection while grabbed and fade
+  smoothly after release. Empty bottles keep the game's fog blend.
+- Indoor liquid lighting follows the cell's sunlight settings.
+- Surface waves evolve independently and respond to fill and tilt.
+  Reflection ripples run on separate clocks.
+- Older appearance settings load and retain their groups and overrides.
+- Desktop offers no in-game UI, Fusion Framework, F4SE Menu Framework, and
+  Dear Modding UI. Frameworks install separately. Basic logging is the
+  default, with Extensive profiling available.

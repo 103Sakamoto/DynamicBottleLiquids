@@ -1,0 +1,645 @@
+{
+  "schema_version": 1,
+  "materials": [
+    {
+      "shape": "DynamicBottleLiquids:beerbottle01",
+      "vertices": 194,
+      "indices": 762,
+      "source_material": "materials/setdressing/glassbeerbottle01alpha.bgsm",
+      "source_sha256": "e319cbc10e5b32163cc8a9856e434db6eac8946308d018ee0d59f8517570f448",
+      "environment_scale": 0.25,
+      "specular_colour": [
+        1.0,
+        0.9529412388801575,
+        0.8509804606437683
+      ],
+      "specular_multiplier": 0.5,
+      "smoothness": 0.8999999761581421,
+      "fresnel_power": 5.0
+    },
+    {
+      "shape": "DynamicBottleLiquids:beerbottle_message",
+      "vertices": 194,
+      "indices": 762,
+      "source_material": "materials/setdressing/glassbeerbottle01alpha.bgsm",
+      "source_sha256": "e319cbc10e5b32163cc8a9856e434db6eac8946308d018ee0d59f8517570f448",
+      "environment_scale": 0.25,
+      "specular_colour": [
+        1.0,
+        0.9529412388801575,
+        0.8509804606437683
+      ],
+      "specular_multiplier": 0.5,
+      "smoothness": 0.8999999761581421,
+      "fresnel_power": 5.0
+    },
+    {
+      "shape": "DynamicBottleLiquids:beerbottlefull01",
+      "vertices": 194,
+      "indices": 762,
+      "source_material": "materials/setdressing/glassbeerbottle01alpha.bgsm",
+      "source_sha256": "e319cbc10e5b32163cc8a9856e434db6eac8946308d018ee0d59f8517570f448",
+      "environment_scale": 0.25,
+      "specular_colour": [
+        1.0,
+        0.9529412388801575,
+        0.8509804606437683
+      ],
+      "specular_multiplier": 0.5,
+      "smoothness": 0.8999999761581421,
+      "fresnel_power": 5.0
+    },
+    {
+      "shape": "DynamicBottleLiquids:beerbottlegwinbunker01",
+      "vertices": 194,
+      "indices": 762,
+      "source_material": "materials/setdressing/glassbeerbottlegwin03alpha.bgsm",
+      "source_sha256": "c4f59ceaf82b50daa6a5791271423d7cbcb6e7a67e78a2d929299d78b4d3e71e",
+      "environment_scale": 0.25,
+      "specular_colour": [
+        1.0,
+        0.9529412388801575,
+        0.8509804606437683
+      ],
+      "specular_multiplier": 0.5,
+      "smoothness": 0.8999999761581421,
+      "fresnel_power": 5.0
+    },
+    {
+      "shape": "DynamicBottleLiquids:beerbottlegwinbunkerempty01",
+      "vertices": 194,
+      "indices": 762,
+      "source_material": "materials/setdressing/glassbeerbottlegwin03alpha.bgsm",
+      "source_sha256": "c4f59ceaf82b50daa6a5791271423d7cbcb6e7a67e78a2d929299d78b4d3e71e",
+      "environment_scale": 0.25,
+      "specular_colour": [
+        1.0,
+        0.9529412388801575,
+        0.8509804606437683
+      ],
+      "specular_multiplier": 0.5,
+      "smoothness": 0.8999999761581421,
+      "fresnel_power": 5.0
+    },
+    {
+      "shape": "DynamicBottleLiquids:beerbottlegwinlager01",
+      "vertices": 194,
+      "indices": 762,
+      "source_material": "materials/setdressing/glassbeerbottlegwin02alpha.bgsm",
+      "source_sha256": "daac9ce4c7ab5de99a09d5b1c4f70024b1b97b19245a98968dabb698870a9b0e",
+      "environment_scale": 0.25,
+      "specular_colour": [
+        1.0,
+        0.9529412388801575,
+        0.8509804606437683
+      ],
+      "specular_multiplier": 0.5,
+      "smoothness": 0.8999999761581421,
+      "fresnel_power": 5.0
+    },
+    {
+      "shape": "DynamicBottleLiquids:beerbottlegwinlagerempty01",
+      "vertices": 194,
+      "indices": 762,
+      "source_material": "materials/setdressing/glassbeerbottlegwin02alpha.bgsm",
+      "source_sha256": "daac9ce4c7ab5de99a09d5b1c4f70024b1b97b19245a98968dabb698870a9b0e",
+      "environment_scale": 0.25,
+      "specular_colour": [
+        1.0,
+        0.9529412388801575,
+        0.8509804606437683
+      ],
+      "specular_multiplier": 0.5,
+      "smoothness": 0.8999999761581421,
+      "fresnel_power": 5.0
+    },
+    {
+      "shape": "DynamicBottleLiquids:beerbottlegwinpaleale01",
+      "vertices": 194,
+      "indices": 762,
+      "source_material": "materials/setdressing/glassbeerbottlegwin05alpha.bgsm",
+      "source_sha256": "73e9013e5107da901fba3a00a096457969268bd87201d56d8c916a4cbac3760e",
+      "environment_scale": 0.25,
+      "specular_colour": [
+        1.0,
+        0.9529412388801575,
+        0.8509804606437683
+      ],
+      "specular_multiplier": 0.5,
+      "smoothness": 0.8999999761581421,
+      "fresnel_power": 5.0
+    },
+    {
+      "shape": "DynamicBottleLiquids:beerbottlegwinpalealeempty01",
+      "vertices": 194,
+      "indices": 762,
+      "source_material": "materials/setdressing/glassbeerbottlegwin05alpha.bgsm",
+      "source_sha256": "73e9013e5107da901fba3a00a096457969268bd87201d56d8c916a4cbac3760e",
+      "environment_scale": 0.25,
+      "specular_colour": [
+        1.0,
+        0.9529412388801575,
+        0.8509804606437683
+      ],
+      "specular_multiplier": 0.5,
+      "smoothness": 0.8999999761581421,
+      "fresnel_power": 5.0
+    },
+    {
+      "shape": "DynamicBottleLiquids:beerbottlegwinpilsner01",
+      "vertices": 194,
+      "indices": 762,
+      "source_material": "materials/setdressing/glassbeerbottlegwin06alpha.bgsm",
+      "source_sha256": "043603ab0c1f36a195ab6e2ead1efd5aead1f0eae205652009e5cc22454bc2ae",
+      "environment_scale": 0.25,
+      "specular_colour": [
+        1.0,
+        0.9529412388801575,
+        0.8509804606437683
+      ],
+      "specular_multiplier": 0.5,
+      "smoothness": 0.8999999761581421,
+      "fresnel_power": 5.0
+    },
+    {
+      "shape": "DynamicBottleLiquids:beerbottlegwinpilsnerempty01",
+      "vertices": 194,
+      "indices": 762,
+      "source_material": "materials/setdressing/glassbeerbottlegwin06alpha.bgsm",
+      "source_sha256": "043603ab0c1f36a195ab6e2ead1efd5aead1f0eae205652009e5cc22454bc2ae",
+      "environment_scale": 0.25,
+      "specular_colour": [
+        1.0,
+        0.9529412388801575,
+        0.8509804606437683
+      ],
+      "specular_multiplier": 0.5,
+      "smoothness": 0.8999999761581421,
+      "fresnel_power": 5.0
+    },
+    {
+      "shape": "DynamicBottleLiquids:beerbottlegwinredale01",
+      "vertices": 194,
+      "indices": 762,
+      "source_material": "materials/setdressing/glassbeerbottlegwin04alpha.bgsm",
+      "source_sha256": "2e25da728dd7a5fe2b7a3f4de78c52d3b68face60d1edf6c254d5fabe3afba3c",
+      "environment_scale": 0.25,
+      "specular_colour": [
+        1.0,
+        0.9529412388801575,
+        0.8509804606437683
+      ],
+      "specular_multiplier": 0.5,
+      "smoothness": 0.8999999761581421,
+      "fresnel_power": 5.0
+    },
+    {
+      "shape": "DynamicBottleLiquids:beerbottlegwinredaleempty01",
+      "vertices": 194,
+      "indices": 762,
+      "source_material": "materials/setdressing/glassbeerbottlegwin04alpha.bgsm",
+      "source_sha256": "2e25da728dd7a5fe2b7a3f4de78c52d3b68face60d1edf6c254d5fabe3afba3c",
+      "environment_scale": 0.25,
+      "specular_colour": [
+        1.0,
+        0.9529412388801575,
+        0.8509804606437683
+      ],
+      "specular_multiplier": 0.5,
+      "smoothness": 0.8999999761581421,
+      "fresnel_power": 5.0
+    },
+    {
+      "shape": "DynamicBottleLiquids:beerbottlegwinstout01",
+      "vertices": 194,
+      "indices": 762,
+      "source_material": "materials/setdressing/glassbeerbottlegwin01alpha.bgsm",
+      "source_sha256": "fa65d384d78613efa05f292cdce5e2dc9123bc724ed055990d814da98d562ac6",
+      "environment_scale": 0.25,
+      "specular_colour": [
+        1.0,
+        0.9529412388801575,
+        0.8509804606437683
+      ],
+      "specular_multiplier": 0.5,
+      "smoothness": 0.8999999761581421,
+      "fresnel_power": 5.0
+    },
+    {
+      "shape": "DynamicBottleLiquids:beerbottlegwinstoutempty01",
+      "vertices": 194,
+      "indices": 762,
+      "source_material": "materials/setdressing/glassbeerbottlegwin01alpha.bgsm",
+      "source_sha256": "fa65d384d78613efa05f292cdce5e2dc9123bc724ed055990d814da98d562ac6",
+      "environment_scale": 0.25,
+      "specular_colour": [
+        1.0,
+        0.9529412388801575,
+        0.8509804606437683
+      ],
+      "specular_multiplier": 0.5,
+      "smoothness": 0.8999999761581421,
+      "fresnel_power": 5.0
+    },
+    {
+      "shape": "DynamicBottleLiquids:bobrovsbestmoonshine",
+      "vertices": 248,
+      "indices": 1122,
+      "source_material": "materials/props/bobrovs.bgsm",
+      "source_sha256": "01849c5432d2c0a3b6ae17267e68aed779e7cea68a90e1fef6f9259fec05bca2",
+      "environment_scale": 0.5,
+      "specular_colour": [
+        0.847058892250061,
+        0.6745098233222961,
+        0.4705882668495178
+      ],
+      "specular_multiplier": 1.0,
+      "smoothness": 1.0,
+      "fresnel_power": 5.0
+    },
+    {
+      "shape": "DynamicBottleLiquids:bottle01empty",
+      "vertices": 508,
+      "indices": 2442,
+      "source_material": "materials/setdressing/playerhouseclutterclean/bottles01.bgsm",
+      "source_sha256": "9ca63bd9015f4271fa9a2624b4d12520197c640023ee75a23d5aa5c54c63793e",
+      "environment_scale": 1.0,
+      "specular_colour": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "specular_multiplier": 1.0,
+      "smoothness": 1.0,
+      "fresnel_power": 5.0
+    },
+    {
+      "shape": "DynamicBottleLiquids:bottle02empty",
+      "vertices": 504,
+      "indices": 2370,
+      "source_material": "materials/setdressing/playerhouseclutterclean/bottles01.bgsm",
+      "source_sha256": "9ca63bd9015f4271fa9a2624b4d12520197c640023ee75a23d5aa5c54c63793e",
+      "environment_scale": 1.0,
+      "specular_colour": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "specular_multiplier": 1.0,
+      "smoothness": 1.0,
+      "fresnel_power": 5.0
+    },
+    {
+      "shape": "DynamicBottleLiquids:bottle03empty",
+      "vertices": 444,
+      "indices": 1908,
+      "source_material": "materials/setdressing/playerhouseclutterclean/bottles01.bgsm",
+      "source_sha256": "9ca63bd9015f4271fa9a2624b4d12520197c640023ee75a23d5aa5c54c63793e",
+      "environment_scale": 1.0,
+      "specular_colour": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "specular_multiplier": 1.0,
+      "smoothness": 1.0,
+      "fresnel_power": 5.0
+    },
+    {
+      "shape": "DynamicBottleLiquids:bottle04empty",
+      "vertices": 349,
+      "indices": 1446,
+      "source_material": "materials/setdressing/playerhouseclutterclean/bottles01.bgsm",
+      "source_sha256": "9ca63bd9015f4271fa9a2624b4d12520197c640023ee75a23d5aa5c54c63793e",
+      "environment_scale": 1.0,
+      "specular_colour": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "specular_multiplier": 1.0,
+      "smoothness": 1.0,
+      "fresnel_power": 5.0
+    },
+    {
+      "shape": "DynamicBottleLiquids:bottlebourbon01",
+      "vertices": 239,
+      "indices": 1110,
+      "source_material": "materials/setdressing/playerhouseclutterclean/bottlebourbon01.bgsm",
+      "source_sha256": "9f2ff1b5a5626907e4efed641fb421ac4c29ee1d62fbfcffc5ed0e5f670db7a5",
+      "environment_scale": 1.0,
+      "specular_colour": [
+        1.0,
+        0.8862745761871338,
+        0.8431373238563538
+      ],
+      "specular_multiplier": 1.0,
+      "smoothness": 1.0,
+      "fresnel_power": 5.0
+    },
+    {
+      "shape": "DynamicBottleLiquids:bottlebourbon01empty",
+      "vertices": 508,
+      "indices": 2442,
+      "source_material": "materials/setdressing/playerhouseclutterclean/bottles01.bgsm",
+      "source_sha256": "9ca63bd9015f4271fa9a2624b4d12520197c640023ee75a23d5aa5c54c63793e",
+      "environment_scale": 1.0,
+      "specular_colour": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "specular_multiplier": 1.0,
+      "smoothness": 1.0,
+      "fresnel_power": 5.0
+    },
+    {
+      "shape": "DynamicBottleLiquids:bottlerum01",
+      "vertices": 240,
+      "indices": 1110,
+      "source_material": "materials/setdressing/playerhouseclutterclean/bottlebourbon01.bgsm",
+      "source_sha256": "9f2ff1b5a5626907e4efed641fb421ac4c29ee1d62fbfcffc5ed0e5f670db7a5",
+      "environment_scale": 1.0,
+      "specular_colour": [
+        1.0,
+        0.8862745761871338,
+        0.8431373238563538
+      ],
+      "specular_multiplier": 1.0,
+      "smoothness": 1.0,
+      "fresnel_power": 5.0
+    },
+    {
+      "shape": "DynamicBottleLiquids:bottlerum01empty",
+      "vertices": 508,
+      "indices": 2442,
+      "source_material": "materials/setdressing/playerhouseclutterclean/bottles01.bgsm",
+      "source_sha256": "9ca63bd9015f4271fa9a2624b4d12520197c640023ee75a23d5aa5c54c63793e",
+      "environment_scale": 1.0,
+      "specular_colour": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "specular_multiplier": 1.0,
+      "smoothness": 1.0,
+      "fresnel_power": 5.0
+    },
+    {
+      "shape": "DynamicBottleLiquids:bottlevodka01",
+      "vertices": 182,
+      "indices": 819,
+      "source_material": "materials/setdressing/playerhouseclutterclean/bottlebourbon01.bgsm",
+      "source_sha256": "9f2ff1b5a5626907e4efed641fb421ac4c29ee1d62fbfcffc5ed0e5f670db7a5",
+      "environment_scale": 1.0,
+      "specular_colour": [
+        1.0,
+        0.8862745761871338,
+        0.8431373238563538
+      ],
+      "specular_multiplier": 1.0,
+      "smoothness": 1.0,
+      "fresnel_power": 5.0
+    },
+    {
+      "shape": "DynamicBottleLiquids:bottlevodka01empty",
+      "vertices": 444,
+      "indices": 1908,
+      "source_material": "materials/setdressing/playerhouseclutterclean/bottles01.bgsm",
+      "source_sha256": "9ca63bd9015f4271fa9a2624b4d12520197c640023ee75a23d5aa5c54c63793e",
+      "environment_scale": 1.0,
+      "specular_colour": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "specular_multiplier": 1.0,
+      "smoothness": 1.0,
+      "fresnel_power": 5.0
+    },
+    {
+      "shape": "DynamicBottleLiquids:bottlewhiskey01",
+      "vertices": 257,
+      "indices": 1149,
+      "source_material": "materials/setdressing/playerhouseclutterclean/bottlebourbon01.bgsm",
+      "source_sha256": "9f2ff1b5a5626907e4efed641fb421ac4c29ee1d62fbfcffc5ed0e5f670db7a5",
+      "environment_scale": 1.0,
+      "specular_colour": [
+        1.0,
+        0.8862745761871338,
+        0.8431373238563538
+      ],
+      "specular_multiplier": 1.0,
+      "smoothness": 1.0,
+      "fresnel_power": 5.0
+    },
+    {
+      "shape": "DynamicBottleLiquids:bottlewhiskey01empty",
+      "vertices": 504,
+      "indices": 2370,
+      "source_material": "materials/setdressing/playerhouseclutterclean/bottles01.bgsm",
+      "source_sha256": "9ca63bd9015f4271fa9a2624b4d12520197c640023ee75a23d5aa5c54c63793e",
+      "environment_scale": 1.0,
+      "specular_colour": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "specular_multiplier": 1.0,
+      "smoothness": 1.0,
+      "fresnel_power": 5.0
+    },
+    {
+      "shape": "DynamicBottleLiquids:bottlewine01",
+      "vertices": 324,
+      "indices": 1446,
+      "source_material": "materials/setdressing/playerhouseclutterclean/bottlebourbon01.bgsm",
+      "source_sha256": "9f2ff1b5a5626907e4efed641fb421ac4c29ee1d62fbfcffc5ed0e5f670db7a5",
+      "environment_scale": 1.0,
+      "specular_colour": [
+        1.0,
+        0.8862745761871338,
+        0.8431373238563538
+      ],
+      "specular_multiplier": 1.0,
+      "smoothness": 1.0,
+      "fresnel_power": 5.0
+    },
+    {
+      "shape": "DynamicBottleLiquids:bottlewine01empty",
+      "vertices": 349,
+      "indices": 1446,
+      "source_material": "materials/setdressing/playerhouseclutterclean/bottles01.bgsm",
+      "source_sha256": "9ca63bd9015f4271fa9a2624b4d12520197c640023ee75a23d5aa5c54c63793e",
+      "environment_scale": 1.0,
+      "specular_colour": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "specular_multiplier": 1.0,
+      "smoothness": 1.0,
+      "fresnel_power": 5.0
+    },
+    {
+      "shape": "DynamicBottleLiquids:bottlewine02",
+      "vertices": 324,
+      "indices": 1446,
+      "source_material": "materials/setdressing/playerhouseclutterclean/bottlebourbon01.bgsm",
+      "source_sha256": "9f2ff1b5a5626907e4efed641fb421ac4c29ee1d62fbfcffc5ed0e5f670db7a5",
+      "environment_scale": 1.0,
+      "specular_colour": [
+        1.0,
+        0.8862745761871338,
+        0.8431373238563538
+      ],
+      "specular_multiplier": 1.0,
+      "smoothness": 1.0,
+      "fresnel_power": 5.0
+    },
+    {
+      "shape": "DynamicBottleLiquids:bottlewine02empty",
+      "vertices": 349,
+      "indices": 1446,
+      "source_material": "materials/setdressing/playerhouseclutterclean/bottles01.bgsm",
+      "source_sha256": "9ca63bd9015f4271fa9a2624b4d12520197c640023ee75a23d5aa5c54c63793e",
+      "environment_scale": 1.0,
+      "specular_colour": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "specular_multiplier": 1.0,
+      "smoothness": 1.0,
+      "fresnel_power": 5.0
+    },
+    {
+      "shape": "DynamicBottleLiquids:dlc04_nukacolabottlewild",
+      "vertices": 340,
+      "indices": 1056,
+      "source_material": "materials/dlc04/props/cola/dlc04nukacolawild.bgsm",
+      "source_sha256": "adb4dc9899b15029349d0ba99bdeaa6e0550841b50e8274fd580e98547ba06c5",
+      "environment_scale": 1.0,
+      "specular_colour": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "specular_multiplier": 1.0,
+      "smoothness": 1.0,
+      "fresnel_power": 5.0
+    },
+    {
+      "shape": "DynamicBottleLiquids:iafanimobjectbottle",
+      "vertices": 194,
+      "indices": 762,
+      "source_material": "materials/setdressing/glassbeerbottle01alpha.bgsm",
+      "source_sha256": "e319cbc10e5b32163cc8a9856e434db6eac8946308d018ee0d59f8517570f448",
+      "environment_scale": 0.25,
+      "specular_colour": [
+        1.0,
+        0.9529412388801575,
+        0.8509804606437683
+      ],
+      "specular_multiplier": 0.5,
+      "smoothness": 0.8999999761581421,
+      "fresnel_power": 5.0
+    },
+    {
+      "shape": "DynamicBottleLiquids:iafanimobjectbourbon",
+      "vertices": 508,
+      "indices": 2442,
+      "source_material": "materials/setdressing/playerhouseclutterclean/bottles01.bgsm",
+      "source_sha256": "9ca63bd9015f4271fa9a2624b4d12520197c640023ee75a23d5aa5c54c63793e",
+      "environment_scale": 1.0,
+      "specular_colour": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "specular_multiplier": 1.0,
+      "smoothness": 1.0,
+      "fresnel_power": 5.0
+    },
+    {
+      "shape": "DynamicBottleLiquids:iafanimobjectrum",
+      "vertices": 508,
+      "indices": 2442,
+      "source_material": "materials/setdressing/playerhouseclutterclean/bottles01.bgsm",
+      "source_sha256": "9ca63bd9015f4271fa9a2624b4d12520197c640023ee75a23d5aa5c54c63793e",
+      "environment_scale": 1.0,
+      "specular_colour": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "specular_multiplier": 1.0,
+      "smoothness": 1.0,
+      "fresnel_power": 5.0
+    },
+    {
+      "shape": "DynamicBottleLiquids:iafanimobjectsarsaparilla",
+      "vertices": 457,
+      "indices": 1890,
+      "source_material": "materials/animatedingestibles/sarsaparilla.bgsm",
+      "source_sha256": "e7de37386afaaaa08c832f84f9a2045883f0d261c02d7f0cc7305e3f66f9f458",
+      "environment_scale": 1.0,
+      "specular_colour": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "specular_multiplier": 1.0,
+      "smoothness": 1.0,
+      "fresnel_power": 5.0
+    },
+    {
+      "shape": "DynamicBottleLiquids:iafanimobjectvodka",
+      "vertices": 444,
+      "indices": 1908,
+      "source_material": "materials/setdressing/playerhouseclutterclean/bottles01.bgsm",
+      "source_sha256": "9ca63bd9015f4271fa9a2624b4d12520197c640023ee75a23d5aa5c54c63793e",
+      "environment_scale": 1.0,
+      "specular_colour": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "specular_multiplier": 1.0,
+      "smoothness": 1.0,
+      "fresnel_power": 5.0
+    },
+    {
+      "shape": "DynamicBottleLiquids:iafanimobjectwhiskey",
+      "vertices": 504,
+      "indices": 2370,
+      "source_material": "materials/setdressing/playerhouseclutterclean/bottles01.bgsm",
+      "source_sha256": "9ca63bd9015f4271fa9a2624b4d12520197c640023ee75a23d5aa5c54c63793e",
+      "environment_scale": 1.0,
+      "specular_colour": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "specular_multiplier": 1.0,
+      "smoothness": 1.0,
+      "fresnel_power": 5.0
+    },
+    {
+      "shape": "DynamicBottleLiquids:iafanimobjectwine",
+      "vertices": 349,
+      "indices": 1446,
+      "source_material": "materials/setdressing/playerhouseclutterclean/bottles01.bgsm",
+      "source_sha256": "9ca63bd9015f4271fa9a2624b4d12520197c640023ee75a23d5aa5c54c63793e",
+      "environment_scale": 1.0,
+      "specular_colour": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "specular_multiplier": 1.0,
+      "smoothness": 1.0,
+      "fresnel_power": 5.0
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+Dynamic Bottle Liquids 2.3.2 by 103Sakamoto and contributors. GPL-3.0.
+DBL uses the Fusion Framework SDK from Bryant-21 and contributors (GPL-3.0) and the Dear ImGui 1.92.7 API (MIT). The Fusion Framework mod supplies the runtime UI.
+https://github.com/Bryant-21/fusion-framework-fo4
+https://www.nexusmods.com/fallout4/mods/111399?tab=files
+
+Desktop dependencies include CommonLibF4, commonlib-shared, MinHook, spdlog, and nlohmann/json. See the accompanying license texts.
+Optional meshes, materials, and gallery images retain their original authors' rights.
+
+Desktop also supports the F4SE Menu Framework and Dear Modding UI public SDKs.
+Install the host for your selected interface separately.
+https://github.com/DCCStudios/F4SEMenuFramework
+https://www.nexusmods.com/fallout4/mods/108874

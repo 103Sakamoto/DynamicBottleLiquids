@@ -1,0 +1,35 @@
+Dynamic Bottle Liquids 2.3.2 - Source & Build Notes
+==================================================
+
+Player downloads (runtime FOMOD installer, compiled binaries, bottle meshes,
+and gallery images) are distributed exclusively on Nexus Mods:
+https://www.nexusmods.com/fallout4/mods/110181?tab=files
+
+Desktop build (OG 1.10.163 / NG 1.10.984 / AE 1.11.240)
+-------------------------------------------------------
+- Source: source/desktop/native/src and source/desktop/shaders
+- Build scripts: build-shaders.ps1, build-all.cmd, test-release.cmd,
+  build-wave-tests.cmd
+- Dependencies: MSVC x64, Windows SDK / FXC, multi-runtime CommonLibF4 fork,
+  MinHook, spdlog, nlohmann/json, Fusion Framework 1.x SDK (import library via
+  prepare-import-library.ps1), F4SE Menu Framework header, and Dear Modding UI
+  SDK. Adapt maintainer dependency paths in compile.rsp and link.rsp to match
+  your local checkout.
+- Desktop shader compilation produces 30 .cso shaders under build/shaders/ with
+  /WX. build-all.cmd builds all 4 UI variants (fusion, mf, dmui, none) and runs
+  DrinkingSessionTests and StartupProfilesTests. test-release.cmd runs
+  RuntimeCompatibilityTests, ViewTests, ShieldStateTests, and
+  UpscalingComposeTests.
+
+Fallout 4 VR build (1.2.72)
+---------------------------
+- Source: source/vr (CMakeLists.txt, native/src, vr/src, shaders)
+- Instructions: source/vr/BUILD.md
+- Configure with COMMON_LIB_F4VR_PATH, CMAKE_PREFIX_PATH (vcpkg
+  x64-windows-static-md), NLOHMANN_JSON_INCLUDE_DIR, and FXC_EXECUTABLE.
+- Build DynamicBottleLiquids and build_tests in Release (16 stereo shaders),
+  then run: ctest -C Release --output-on-failure
+
+Note: package.py and verify-installs.py expect the maintainer's base 2.3.1
+FOMOD archive, dev/patches assets, and downloaded fomod-images thumbnails,
+which are intentionally omitted from GitHub.
